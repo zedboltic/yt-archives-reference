@@ -156,6 +156,12 @@ entries:
       - ヴァイスシュヴァルツ ホロライブプロダクション vol.2
   - canonicalName: Wii U
   - canonicalName: ウォルト・ディズニー・ワールド マジックキングダム アドベンチャー DLC
+    aliases:
+      - マインクラフト X ウォルト・ディズニー・ワールド マジックキングダム アドベンチャー DLC
+      - マジックキングダム アドベンチャー DLC
+      - WDW マジックキングダム アドベンチャー
+    hypernyms:
+      - Minecraft
   - canonicalName: 写るんです
   - canonicalName: ウルトラマンカードゲーム
   - canonicalName: Xperia
