@@ -4073,8 +4073,11 @@ entries:
   - canonicalName: コール オブ デューティ ヴァンガード
     aliases:
       - 'Call of Duty: Vanguard'
+      - CoD:V
+      - CoD Vanguard
     hypernyms:
       - コール オブ デューティシリーズ
+      - Call of Duty
   - canonicalName: コール オブ デューティ ウォーゾーン
     aliases:
       - Warzone
