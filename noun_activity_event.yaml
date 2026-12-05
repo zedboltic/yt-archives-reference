@@ -1,4 +1,4 @@
-﻿version: 1
+version: 1
 kind: 活動・イベント・企画
 comment:
   - 配信企画、イベント、コラボ、キャンペーン、ライブ、スポーツ大会、ゲーム大会、展示会、祭り、記念日など
@@ -1988,6 +1988,7 @@ entries:
   - canonicalName: 百鬼あやめ 活動3周年記念
     aliases:
       - 百鬼あやめ3周年記念グッズ
+      - 百鬼あやめ３周年
     hypernyms:
       - 百鬼あやめ
   - canonicalName: 百鬼あやめ 活動4周年記念
