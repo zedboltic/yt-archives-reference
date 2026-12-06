@@ -5921,6 +5921,11 @@ entries:
     aliases:
       - 僕の夏休み
   - canonicalName: ぼくのなつやすみ4 瀬戸内少年探偵団「ボクと秘密の地図」
+    aliases:
+      - ぼくのなつやすみ4
+      - ぼくなつ4
+    hypernyms:
+      - ぼくのなつやすみシリーズ
   - canonicalName: ぼくは航空管制官4
   - canonicalName: ぽこ あ ポケモン
     aliases:
