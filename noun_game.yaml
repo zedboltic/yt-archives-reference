@@ -893,8 +893,10 @@ entries:
     aliases:
       - ファイナルファンタジー・クリスタルクロニクル リマスター
       - FINAL FANTASY CRYSTAL CHRONICLES Remastered Edition
+      - FFCCリマスター
     hypernyms:
       - FINAL FANTASYシリーズ
+      - ファイナルファンタジー・クリスタルクロニクルシリーズ
   - canonicalName: FINAL FANTASY II
     aliases:
       - ファイナルファンタジーII
