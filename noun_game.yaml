@@ -3160,6 +3160,8 @@ entries:
       - Totally Accurate Battle Simulator（トータリー・アキュレート・バトル・シミュレーター）
       - TABS (Totally Accurate Battle Simulator)
   - canonicalName: Totally Accurate Battlegrounds
+    aliases:
+      - TABG
   - canonicalName: Tower Unite
     aliases:
       - タワーユナイト
