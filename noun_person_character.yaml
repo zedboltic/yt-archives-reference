@@ -1,4 +1,4 @@
-﻿version: 1
+version: 1
 kind: 人物・キャラクター
 comment:
   - 実在の人物、架空の人物、キャラクターなど
@@ -14,6 +14,11 @@ entries:
       - ヤゴー
   - canonicalName: アグネスデジタル
   - canonicalName: しんちゃん
+    aliases:
+      - 野原シンノスケ
+      - しんのすけ
+    hypernyms:
+      - クレヨンしんちゃん
   - canonicalName: ゼルダ
   - canonicalName: ソニック
   - canonicalName: ドラえもん
