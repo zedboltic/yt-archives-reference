@@ -1,4 +1,4 @@
-﻿version: 1
+version: 1
 kind: 活動・イベント・企画
 comment:
   - 配信企画、イベント、コラボ、キャンペーン、ライブ、スポーツ大会、ゲーム大会、展示会、祭り、記念日など
@@ -2424,6 +2424,7 @@ entries:
   - canonicalName: うさ建夏祭り
     aliases:
       - うさ健夏祭り
+      - うさ建夏祭り後夜祭
     hypernyms:
       - ホロライブ
   - canonicalName: エリザベス女王杯
