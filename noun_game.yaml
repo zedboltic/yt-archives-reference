@@ -4668,6 +4668,11 @@ entries:
   - canonicalName: ゼルダの伝説 時のオカリナ
     hypernyms:
       - ゼルダの伝説シリーズ
+    aliases:
+      - "The Legend of Zelda: Ocarina of Time"
+      - "Zelda: Ocarina of Time"
+      - OoT
+      - Zelda 64
   - canonicalName: ゼルダの伝説 神々のトライフォース
     hypernyms:
       - ゼルダの伝説シリーズ
