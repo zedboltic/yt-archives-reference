@@ -256,6 +256,12 @@ entries:
       - リオナ
       - ホロライブ DEV_IS 響咲リオナ
       - Isaki Riona
+      - 響咲リオナ/ホロライブ
+      - ホロライブ 響咲リオナ
+      - ホロライブ FLOW GLOW 響咲リオナ
+    hypernyms:
+      - ホロライブ
+      - FLOW GLOW
   - canonicalName: 桐生ココ
     aliases:
       - きりゅうここ
