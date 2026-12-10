@@ -288,6 +288,9 @@ entries:
   - canonicalName: BLEACH Brave Souls
     aliases:
       - BLEACH Brave Souls（ブリーチ ブレイブソウルズ）
+      - ブレソル
+    hypernyms:
+      - BLEACH
   - canonicalName: BLEACH Rebirth of Souls
     aliases:
       - BLEACH Rebirth of Souls（ブリーチ リバース・オブ・ソウルズ）
