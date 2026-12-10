@@ -5352,6 +5352,8 @@ entries:
   - canonicalName: なつもん! 20世紀の夏休み
   - canonicalName: なめこ栽培キット
   - canonicalName: ナビつき! つくってわかる はじめてゲームプログラミング
+    aliases:
+      - ナビつき！
   - canonicalName: ナリタブライアン
     aliases:
       - 成田ブライアン
