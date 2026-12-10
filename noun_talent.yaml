@@ -1180,3 +1180,10 @@ entries:
   - canonicalName: ふ～ど
     aliases:
       - Fuudo
+  - canonicalName: 朝ノ瑠璃
+    aliases:
+      - 瑠璃姉
+      - 瑠璃お姉ちゃん
+      - Asano Ruri
+    hypernyms:
+      - 朝ノ姉妹ぷろじぇくと
