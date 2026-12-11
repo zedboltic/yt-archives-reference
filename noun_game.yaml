@@ -5376,6 +5376,10 @@ entries:
   - canonicalName: ニューダンガンロンパV3 みんなのコロシアイ新学期
     aliases:
       - ダンガンロンパV3
+      - ニューダンガンロンパV3
+      - "Danganronpa V3: Killing Harmony"
+    hypernyms:
+      - ダンガンロンパシリーズ
   - canonicalName: ニュールーマニア
   - canonicalName: ニュールーマニア ザ・パッセージ
   - canonicalName: ニュールーマニア ポロリ青春
