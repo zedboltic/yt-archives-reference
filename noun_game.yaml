@@ -3975,6 +3975,11 @@ entries:
     aliases:
       - Grand Theft Auto VI
       - GTA6
+      - Grand Theft Auto 6
+      - GTA VI
+      - グランド・セフト・オート6
+    hypernyms:
+      - グランド・セフト・オートシリーズ
   - canonicalName: グランブルーファンタジー
     aliases:
       - GRANBLUE FANTASY
