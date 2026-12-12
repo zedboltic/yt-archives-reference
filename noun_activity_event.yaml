@@ -1,4 +1,4 @@
-﻿version: 1
+version: 1
 kind: 活動・イベント・企画
 comment:
   - 配信企画、イベント、コラボ、キャンペーン、ライブ、スポーツ大会、ゲーム大会、展示会、祭り、記念日など
@@ -970,6 +970,7 @@ entries:
       - ホロライブ1期生3rd Anniversary Live『from1st』
       - hololive 1st Generation 3rd Anniversary LIVE「from 1st」
       - ホロライブ1期生 3rd Anniversary Live
+      - ホロライブ1期生の3周年記念ライブ「from 1st」
     hypernyms:
       - ホロライブ
       - ホロライブ1期生
