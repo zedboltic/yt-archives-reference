@@ -1020,6 +1020,8 @@ entries:
   - canonicalName: ホロライブ学力診断
   - canonicalName: ホロライブ・キュリアスユニバース
   - canonicalName: ホロライブミステリー劇場
+    aliases:
+      - ホロミス劇場
   - canonicalName: ホロライブミステリー劇場3
   - canonicalName: ホロライブミステリー劇場2
   - canonicalName: ホロライブミステリー劇場4
