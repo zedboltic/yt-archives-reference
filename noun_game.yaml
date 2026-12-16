@@ -5202,6 +5202,11 @@ entries:
   - canonicalName: ドラゴンクエストビルダーズ2 破壊神シドーとからっぽの島
     aliases:
       - ドラゴンクエストビルダーズ2
+      - ドラクエビルダーズ2
+      - DQB2
+      - Dragon Quest Builders 2
+    hypernyms:
+      - ドラゴンクエストビルダーズシリーズ
   - canonicalName: ドラゴンクエストモンスターズ
     hypernyms:
       - ドラゴンクエストモンスターズシリーズ
