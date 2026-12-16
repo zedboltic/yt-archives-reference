@@ -4654,6 +4654,11 @@ entries:
   - canonicalName: ゼルダの伝説 ブレス オブ ザ ワイルド エキスパンション・パス
     hypernyms:
       - ゼルダの伝説シリーズ
+      - ゼルダの伝説 ブレス オブ ザ ワイルド
+    aliases:
+      - ゼルダの伝説BotW DLC
+      - ブレワイDLC
+      - ゼルダの伝説 ブレスオブザワイルド DLC
   - canonicalName: ゼルダの伝説 ブレス オブ ザ ワイルド 英傑たちの詩
     aliases:
       - 英傑たちの詩
