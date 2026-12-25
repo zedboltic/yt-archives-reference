@@ -1180,3 +1180,10 @@ entries:
   - canonicalName: ふ～ど
     aliases:
       - Fuudo
+  - canonicalName: 八重沢なとり
+    aliases:
+      - なとなと
+      - Yaezawa Natori
+    hypernyms:
+      - .LIVE
+      - アイドル部
