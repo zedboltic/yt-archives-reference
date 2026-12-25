@@ -3626,6 +3626,9 @@ entries:
       - イナズマイレブン 英雄たちのビクトリーロード
   - canonicalName: イナズマイレブンシリーズ
   - canonicalName: インディヴィジブル 闇を祓う魂たち
+    aliases:
+      - インディヴィジブル
+      - Indivisible
   - canonicalName: インテリポッター
   - canonicalName: インペリアル サガ エクリプス
   - canonicalName: うたわれるもの
