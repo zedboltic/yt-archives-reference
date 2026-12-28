@@ -1180,3 +1180,8 @@ entries:
   - canonicalName: ふ～ど
     aliases:
       - Fuudo
+  - canonicalName: 魔乃アロエ
+    aliases:
+      - Mano Aloe
+    hypernyms:
+      - ホロライブ
