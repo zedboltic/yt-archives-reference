@@ -6288,6 +6288,8 @@ entries:
   - canonicalName: マリオパーティ2
     hypernyms:
       - マリオパーティシリーズ
+    aliases:
+      - マリパ2
   - canonicalName: マリオパーティ3
     hypernyms:
       - マリオパーティシリーズ
