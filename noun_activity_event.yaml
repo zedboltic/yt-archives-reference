@@ -1,4 +1,4 @@
-﻿version: 1
+version: 1
 kind: 活動・イベント・企画
 comment:
   - 配信企画、イベント、コラボ、キャンペーン、ライブ、スポーツ大会、ゲーム大会、展示会、祭り、記念日など
@@ -690,6 +690,11 @@ entries:
     hypernyms:
       - グランド・セフト・オートV
   - canonicalName: 雪山ホロ人狼
+    aliases:
+      - ホロ雪山人狼
+      - ホロどっと雪山人狼
+    hypernyms:
+      - Project Winter
   - canonicalName: ホロ五目並べ
   - canonicalName: Apex Legends Global Series
     aliases:
