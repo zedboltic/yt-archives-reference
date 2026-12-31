@@ -1180,3 +1180,8 @@ entries:
   - canonicalName: ふ～ど
     aliases:
       - Fuudo
+  - canonicalName: 舞元啓介
+    aliases:
+      - Maimoto Keisuke
+    hypernyms:
+      - にじさんじ
